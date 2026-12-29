@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+test_arsivleri/
+zip_baslik_okuyucu
+zip_baslik_okuyucu.exe
